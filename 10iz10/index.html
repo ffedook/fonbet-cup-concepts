@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070e1c" />
+    <title>10 из 10 · FONBET × КХЛ</title>
+    <meta
+      name="description"
+      content="10 лет на одной линии. Прогнозы на 10 матчей КХЛ и квизы в поддержку любимого клуба. Демонстрация портала."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23ed1739'/%3E%3Ctext x='32' y='47' fill='white' font-size='42' text-anchor='middle' font-weight='900' font-style='italic' font-family='sans-serif'%3E10%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="head"></header>
+    <main>
+      <section id="hero"></section>
+      <aside id="welcome" aria-label="Знакомство с порталом" hidden></aside>
+      <div class="wrap">
+        <div class="layout">
+          <div>
+            <section id="forecast"></section>
+            <div id="past"></div>
+          </div>
+          <div>
+            <section id="quiz"></section>
+            <div id="pastQuiz"></div>
+            <section id="rating" class="box"></section>
+          </div>
+        </div>
+        <section id="story"></section>
+        <section id="rules" class="box"></section>
+      </div>
+    </main>
+    <footer id="footer"></footer>
+    <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>Чтобы сделать прогноз или пройти квиз, включи JavaScript в браузере.</noscript>
+    <script src="quiz.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
